@@ -1,0 +1,25 @@
+// styles/theme.scss
+
+// light theme
+.theme-light {
+  --color-primary: #{$color-primary};
+  --color-secondary: #{$color-secondary};
+  --color-accent: #{$color-accent};
+  --color-background: #{$color-background};
+  --color-card: #{$color-card};
+  --color-text-primary: #{$color-text-primary};
+  --color-text-secondary: #{$color-text-secondary};
+  --shadow-card: #{$shadow-medium};
+}
+
+// dark theme
+.theme-dark {
+  --color-primary: #{$color-primary-dark};
+  --color-secondary: #{$color-secondary-dark};
+  --color-accent: #{$color-accent-dark};
+  --color-background: #{$color-background-dark};
+  --color-card: #{$color-card-dark};
+  --color-text-primary: #{$color-text-primary-dark};
+  --color-text-secondary: #{$color-text-secondary-dark};
+  --shadow-card: #{$shadow-medium};
+}

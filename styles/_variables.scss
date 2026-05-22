@@ -1,0 +1,56 @@
+// styles/_variables.scss
+
+// color palette - light theme
+$color-primary: #8B9DC3;
+$color-secondary: #C3B1E1;
+$color-accent: #FFB5BA;
+$color-background: #F8F9FA;
+$color-card: #FFFFFF;
+$color-text-primary: #2D3436;
+$color-text-secondary: #636E72;
+
+// color palette - dark theme
+$color-primary-dark: #A5B4E8;
+$color-secondary-dark: #D4C1EC;
+$color-accent-dark: #FFACA8;
+$color-background-dark: #121212;
+$color-card-dark: #1E1E1E;
+$color-text-primary-dark: #F5F5F5;
+$color-text-secondary-dark: #9E9E9E;
+
+// border radius
+$radius-small: 8px;
+$radius-medium: 12px;
+$radius-large: 20px;
+$radius-xl: 24px;
+
+// spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// font sizes
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-xxl: 24px;
+
+// shadows
+$shadow-small: 0 2px 8px rgba(0, 0, 0, 0.06);
+$shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.08);
+$shadow-large: 0 8px 32px rgba(0, 0, 0, 0.12);
+
+// transitions
+$transition-fast: 0.15s ease-out;
+$transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+// z-index
+$z-index-tabbar: 100;
+$z-index-navbar: 99;
+$z-index-modal: 200;
+$z-index-toast: 300;
